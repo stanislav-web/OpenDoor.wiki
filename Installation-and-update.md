@@ -28,4 +28,7 @@ python opendoor.py --update
 ```
 ![GNU General Public License](images/update.jpg)
 
-Thats all!
+Thats all! Try your fist launch
+```
+python opendoor.py -h
+```
