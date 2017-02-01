@@ -1,10 +1,12 @@
-OWASP Directory Access Scanner <sup>(redesigned)</sup>
+OWASP Directory Access Scanner
 ==================================
-![Alt text](http://dl2.joxi.net/drive/2016/08/04/0001/0378/90490/90/4b4470c268.jpg "Hackware")
 
-This application scans the site directories and find all possible ways to login, empty directories and entry points.
-Scans conducted in the dictionary that is included in this application.
+This application scans the site directories and find all possible ways to login, index of/ dirs and entry points.
+The scanning is performed by the dictionary that came with the software. Possiblly to use own dictionaries.
 This software is written for informational purposes and is an open source product under the GPL license.
+
+Dictionaries are constantly updated, also expanding application functionality.
+
 
 ***Testing of the software on the commercial systems and organizations is prohibited!***
 
