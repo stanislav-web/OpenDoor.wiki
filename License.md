@@ -1,6 +1,6 @@
 ![GNU General Public License](images/lgpl.jpg)
 
-OpenDoor Directory Access scanner
+OpenDoor WEB Directory Scanner
 Copyright (C) 2017  Stanislav WEB
 
 This program is free software: you can redistribute it and/or modify
@@ -15,8 +15,5 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with this program.  If not, see [GNU General Public License](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
-OpenDoor Directory Access scanner
-Copyright (C) 2017  Stanislav WEB
-
-
+OpenDoor OWASP WEB Directory Scanner
 Development Team: Stanislav WEB
