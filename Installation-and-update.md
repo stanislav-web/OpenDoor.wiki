@@ -9,7 +9,7 @@ Now being tested, and the next will be published in other sources, such as Pypi.
 |2.7|[![Build Status](https://travis-ci.org/stanislav-web/OpenDoor.svg?branch=master)](https://travis-ci.org/stanislav-web/OpenDoor)    | ?  | [![Build status](https://ci.appveyor.com/api/projects/status/3hmrb64ofdssi4qd?svg=true)](https://ci.appveyor.com/project/stanislav-web/opendoor)|
 
   
-   * #### GNU Linux
+   * **GNU Linux**
 
 Clone repo. `master` - is the most actual branch which always has the latest updates
 ```
@@ -32,7 +32,7 @@ Try your fist launch
         python opendoor.py -h
 ```
 
-   * #### Windows XP/7/8/10
+   *  **Windows XP/7/8/10**
         
 I would recommend you to install GUI for Git at first if you dont have pre installed Git on your laptop.
 Please see [https://git-for-windows.github.io](https://git-for-windows.github.io)
@@ -58,7 +58,7 @@ Try your fist launch
         C:\opendoor>python opendoor.py -h
 ```
 
-   * #### OSX 
+   * **OSX**
         
 [TODO] Docs is not complete because package wasn't tested for Mac
 
@@ -66,9 +66,11 @@ Try your fist launch
 
 You have an update a package using `git pull origin master` inside or run update process from interface:
 ```
+# GNU Linux
 python opendoor.py --update
 ```
-or 
+ 
 ```
+# Win
 C:\opendoor>python opendoor.py --update
 ```
