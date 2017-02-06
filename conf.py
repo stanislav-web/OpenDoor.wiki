@@ -30,8 +30,7 @@
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
 # ones.
 extensions = [
-    'sphinx.ext.autodoc',
-    'sphinx.ext.ifconfig',
+    'sphinx.ext.autodoc'
 ]
 
 # Add any paths that contain templates here, relative to this directory.
@@ -48,7 +47,7 @@ source_suffix = '.md'
 # source_encoding = 'utf-8-sig'
 
 # The master toctree document.
-master_doc = 'Index'
+master_doc = 'index'
 
 # General information about the project.
 project = u'OWASP WEB Directory Scanner'
