@@ -21,4 +21,3 @@ Also, you can suggest an ideas and create a task in my issue
 ### Documentation
 - [Opendoor OWASP CookBook ](https://github.com/stanislav-web/OpenDoor/wiki)
 - [Issues](https://github.com/stanislav-web/OpenDoor/issues)
-
