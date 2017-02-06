@@ -12,7 +12,7 @@ Dictionaries are constantly updated, also expanding application functionality.
 
 ![Alt text](http://dl3.joxi.net/drive/2017/01/30/0001/0378/90490/90/e309742b5c.jpg "OpenDoor OWASP")
 
-#### [Changelog](CHANGELOG.md) (last changes)
+#### [Changelog](Changelog.md) (last changes)
 
 ### Contributors
 If  you like to contribute to the development of the project in that case pull requests are open for you.

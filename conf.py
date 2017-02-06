@@ -47,7 +47,7 @@ source_suffix = '.md'
 # source_encoding = 'utf-8-sig'
 
 # The master toctree document.
-master_doc = 'Home'
+master_doc = 'Index'
 
 # General information about the project.
 project = u'OWASP WEB Directory Scanner'
