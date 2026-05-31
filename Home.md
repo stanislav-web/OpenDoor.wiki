@@ -1,6 +1,6 @@
 # OpenDoor — OWASP Web Recon & Directory Discovery Platform
 
-![OpenDoor](https://raw.githubusercontent.com/stanislav-web/OpenDoor/master/logo.png)
+![OpenDoor](https://raw.githubusercontent.com/stanislav-web/OpenDoor/master/examples/screenshots/cli.png)
 
 **OpenDoor** is an open-source CLI Web Recon & Directory Discovery Platform for authorized security work.
 
